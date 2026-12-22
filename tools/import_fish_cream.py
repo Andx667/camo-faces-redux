@@ -13,6 +13,7 @@
 #   addons/cream/data/<kit>/<variant>/   materials and textures
 #   addons/cream/CfgFaces.hpp            one face class per head, kit and variant
 #   addons/cream/CfgCamo.hpp             categories and schemes for cfr_common's registry
+#   addons/cream/data/UI/icon_cream_ca.paa      ACE action icon for the cream schemes
 #   addons/items/data/UI/gear_<Kit>_Cream.paa   inventory icons for the cream sticks
 
 import re
@@ -86,6 +87,9 @@ def copy_assets(fish: Path, faces: dict, heads: list[str]) -> None:
     for kit, variant, file in sorted(textures):
         shutil.copyfile(fish / "addons" / kit / "heads" / f"{variant}_cream" / file,
                         ADDON / "data" / kit / variant / file)
+    (ADDON / "data" / "UI").mkdir(parents=True)
+    shutil.copyfile(fish / "addons" / "common" / "ui" / "icon_camocream_ca.paa",
+                    ADDON / "data" / "UI" / "icon_cream_ca.paa")
     for kit in KITS:
         shutil.copyfile(fish / "addons" / kit / "ui" / f"item_{kit}.paa",
                         REPO / "addons" / "items" / "data" / "UI" / f"gear_{kit.capitalize()}_Cream.paa")
@@ -142,6 +146,7 @@ def write_registry(heads: list[str]) -> None:
             out += [f"    class Cream{kit.capitalize()}{variant.capitalize()} {{",
                     f"        displayName = CSTRING({kit}_{variant});",
                     f"        shortName = CSTRING({variant});",
+                    "        icon = QPATHTOF(data\\UI\\icon_cream_ca.paa);",
                     f"        items[] = {{QEGVAR(items,{kit.capitalize()}_CreamStick)}};",
                     f"        categories[] = {{\"{kit}_cream\"}};",
                     "        class Faces {"]

@@ -29,7 +29,7 @@ Everything except `config.cpp`, `script_component.hpp`, `stringtable.xml` and th
 | `CfgFaces.hpp` | 1344 face classes (84 heads × 16) |
 | `CfgCamo.hpp` | The 4 categories and 16 schemes, with their face pairs |
 
-The script also copies Fish's kit icons to `cfr_items` (`data/UI/gear_<Kit>_Cream.paa`). To pick up a new Fish release, re-run it and review the diff.
+The script also copies Fish's cream action icon (`data/UI/icon_cream_ca.paa`, used by every cream scheme) and his kit icons to `cfr_items` (`data/UI/gear_<Kit>_Cream.paa`). To pick up a new Fish release, re-run it and review the diff.
 
 ## Coverage
 
