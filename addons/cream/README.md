@@ -40,6 +40,14 @@ To pick up a new Fish release, re-run it and review the diff.
 
 `CfgMagazines.hpp` defines `cfr_cream_<Kit>_CreamStick`, one per kit. Each inherits from `cfr_items_US_FacepaintStick`, so it is a 12-use consumable like the facepaint sticks (see `cfr_items`' README), with Fisher's icon and, for now, the US stick's model. `CfgVehicles.hpp` merges them into `cfr_items_box`'s `TransportMagazines`, 10 of each.
 
+## Fixes to Fish's materials
+
+- **Greek heads 02 and 04 had no cream.** In every kit and variant, Fish's `m_greek_02.rvmat` and `m_greek_04.rvmat` have an empty mask (`#(argb,8,8,3)color(0,0,0,0,MC)`) in the stage where every other face material has the variant's `cream.paa`. The import puts `cream.paa` there, and stops if any other face material turns up without a cream layer.
+
+## Known issues
+
+- **The cream vanishes when AfricanHead_01-03 or TanoanHead_A3_01 is wounded.** Their injury rvmats (Fish's, used as `materialWounded1/2`) use the `Super` shader with the game's own `m_injury_mc.paa` and no cream layer, unlike every other head's, which keep the cream through Fish's `m_w1_mc.paa`. The unwounded faces are fine. Not fixed yet: the layer layout differs, so a cream stage there needs an in-game test. Using the unwounded material instead would keep the cream but hide the wounds.
+
 ## Coverage
 
 Fish covers 99 heads. The import keeps the 84 that CFR registers in `CfgCamoBaseFaces` (see `cfr_faces`), so DLC ownership gating works as for every other scheme. Fish's extra campaign heads (Kerry, Miller, Nikos and so on) aren't CFR base faces and are left out. Adding them would mean registering them as base faces, which none of CFR's other schemes cover.

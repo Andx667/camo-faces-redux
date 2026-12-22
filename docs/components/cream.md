@@ -16,6 +16,8 @@ There are four creams, each with its own stick:
 - The creams work like every other pattern: they wash off in water and wear off over time if those settings are on.
 - They cover the same faces as the rest of the mod, DLC faces included if you own the DLC.
 
+Known issue: on the four darkest faces (African 1-3 and Tanoan 1), the cream disappears while the face shows wounds, and comes back once healed.
+
 Scheme ids for scripting (`cfr_common_fnc_setCamo`) are `Cream<Kit><Variant>`, for example `CreamDesertRegular` or `CreamSnowHalf`.
 
 ## Credits

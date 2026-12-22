@@ -33,6 +33,9 @@ PROP_RE = re.compile(r"(material|materialWounded1|materialWounded2)\s*=\s*QPATHT
 DLC_RE = re.compile(r'dlc\s*=\s*"(\w+)"')
 FISH_PATH_RE = re.compile(r"z\\fish_camo_cream\\addons\\(\w+)\\heads\\(\w+)_cream\\", re.I)
 REGISTRY_FACE_RE = re.compile(r"^\s*class (\w+) \{", re.M)
+# Fish's m_greek_02 and m_greek_04 have this empty mask where every other face material has the
+# variant's cream.paa, so those two heads would show no cream
+EMPTY_CREAM_STAGE_RE = re.compile(r'(class Stage2\s*\{\s*texture\s*=\s*)"#\(argb,8,8,3\)color\((?:0(?:\.0)?,){3}0(?:\.0)?,MC\)"')
 
 
 def cfr_base_faces() -> list[str]:
@@ -69,7 +72,8 @@ def copy_assets(fish: Path, faces: dict, heads: list[str]) -> None:
     for (head, kit, variant), props in faces.items():
         if head not in heads:
             continue
-        for _, file in (props[k] for k in ("material", "materialWounded1", "materialWounded2")):
+        for prop in ("material", "materialWounded1", "materialWounded2"):
+            file = props[prop][1]
             dst = ADDON / "data" / kit / variant / file
             if dst.exists():
                 continue
@@ -79,6 +83,11 @@ def copy_assets(fish: Path, faces: dict, heads: list[str]) -> None:
                 if (m.group(1).lower(), m.group(2).lower()) != (kit, variant):
                     sys.exit(f"{src}: references another kit or variant: {m.group(0)}")
             text = FISH_PATH_RE.sub(lambda m: f"z\\cfr\\addons\\cream\\data\\{kit}\\{variant}\\", text)
+            if prop == "material" and "cream.paa" not in text:
+                text, fixed = EMPTY_CREAM_STAGE_RE.subn(
+                    lambda m: f'{m.group(1)}"z\\cfr\\addons\\cream\\data\\{kit}\\{variant}\\cream.paa"', text)
+                if not fixed:
+                    sys.exit(f"{src}: face material without a cream layer, and not the known empty-mask case")
             text = text.replace("\t", "    ")  # the repo's style check rejects tabs
             if "fish_camo_cream" in text.lower():
                 sys.exit(f"{src}: a Fish path is left after rewriting")
