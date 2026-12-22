@@ -8,5 +8,6 @@ Camo Faces Redux follows the standard ACE-style addon layout: functionality is s
 | [Common](common.md) | `cfr_common` | Core logic: the face and scheme registry, applying/removing camo |
 | [Dialog](dialog.md) | `cfr_dialog` | The in-game UI for choosing and applying camo |
 | [Faces](faces.md) | `cfr_faces` | The camouflaged face variants and textures |
+| [Camo Cream](cream.md) | `cfr_cream` | Fisher's camo creams (Desert, Europe, Snow, Tropical) |
 | [Items](items.md) | `cfr_items` | The facepaint inventory items and their box |
 | [Zeus Enhanced Compat](compat_zen.md) | `cfr_compat_zen` | Optional: lets a Zeus curator apply/remove camo from ZEN's context menu |

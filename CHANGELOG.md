@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Cream - Add Fisher's camo creams from Fish Camo Cream (Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light) with their own camo cream sticks, no extra mod needed. This part of the mod is licensed APL-SA, like Fish Camo Cream (#80) by Andx
+
 ### Changed
 
 - Main - Change the launcher entry to show the mod's version, and the GitHub link to point to the renamed repository (#67) by Andx
