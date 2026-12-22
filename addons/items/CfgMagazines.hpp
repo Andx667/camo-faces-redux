@@ -39,26 +39,4 @@ class CfgMagazines {
         descriptionShort = CSTRING(SnowStripes_FacepaintStick_descriptionShort);
         FACEPAINT_ART(BW);
     };
-    // Fish Camo Cream's kits as sticks, unlocking the cfr_cream schemes. Fisher's inventory icons;
-    // the model is the US stick's for now (Fish's kit models carry ~18 MB of textures each)
-    class GVAR(Desert_CreamStick): GVAR(US_FacepaintStick) {
-        displayName = CSTRING(Desert_CreamStick_DisplayName);
-        descriptionShort = CSTRING(Desert_CreamStick_descriptionShort);
-        picture = QPATHTOF(data\UI\gear_Desert_Cream.paa);
-    };
-    class GVAR(Europe_CreamStick): GVAR(US_FacepaintStick) {
-        displayName = CSTRING(Europe_CreamStick_DisplayName);
-        descriptionShort = CSTRING(Europe_CreamStick_descriptionShort);
-        picture = QPATHTOF(data\UI\gear_Europe_Cream.paa);
-    };
-    class GVAR(Snow_CreamStick): GVAR(US_FacepaintStick) {
-        displayName = CSTRING(Snow_CreamStick_DisplayName);
-        descriptionShort = CSTRING(Snow_CreamStick_descriptionShort);
-        picture = QPATHTOF(data\UI\gear_Snow_Cream.paa);
-    };
-    class GVAR(Tropical_CreamStick): GVAR(US_FacepaintStick) {
-        displayName = CSTRING(Tropical_CreamStick_DisplayName);
-        descriptionShort = CSTRING(Tropical_CreamStick_descriptionShort);
-        picture = QPATHTOF(data\UI\gear_Tropical_Cream.paa);
-    };
 };

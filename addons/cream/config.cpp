@@ -14,9 +14,17 @@ class CfgPatches {
         };
         units[] = {};
         weapons[] = {};
+        magazines[] = {
+            QGVAR(Desert_CreamStick),
+            QGVAR(Europe_CreamStick),
+            QGVAR(Snow_CreamStick),
+            QGVAR(Tropical_CreamStick)
+        };
         VERSION_CONFIG;
     };
 };
 
 #include "CfgFaces.hpp"
 #include "CfgCamo.hpp"
+#include "CfgMagazines.hpp"
+#include "CfgVehicles.hpp"

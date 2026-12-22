@@ -28,10 +28,6 @@ class CfgPatches {
             QGVAR(BW_FacepaintStick),
             QGVAR(Serbian_FacepaintStick),
             QGVAR(SnowStripes_FacepaintStick),
-            QGVAR(Desert_CreamStick),
-            QGVAR(Europe_CreamStick),
-            QGVAR(Snow_CreamStick),
-            QGVAR(Tropical_CreamStick),
         };
         VERSION_CONFIG;
     };

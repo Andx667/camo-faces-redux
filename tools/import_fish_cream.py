@@ -3,7 +3,8 @@
 # IMPORT FISH CAMO CREAM
 # ----------------------
 # Folds Fisher's Fish Camo Cream (https://github.com/RSpeekenbrink/fish_camo_cream, APL-SA) into
-# addons/cream. Fish's camo faces are vanilla heads with a swapped material that lays one shared
+# addons/cream, which is licensed APL-SA for that reason - keep everything derived from Fish
+# inside that folder. Fish's camo faces are vanilla heads with a swapped material that lays one shared
 # cream texture over the head, so the import copies his materials and textures, rewrites their
 # paths to this mod's, and writes the config for the heads CFR also supports.
 #
@@ -14,7 +15,7 @@
 #   addons/cream/CfgFaces.hpp            one face class per head, kit and variant
 #   addons/cream/CfgCamo.hpp             categories and schemes for cfr_common's registry
 #   addons/cream/data/UI/icon_cream_ca.paa      ACE action icon for the cream schemes
-#   addons/items/data/UI/gear_<Kit>_Cream.paa   inventory icons for the cream sticks
+#   addons/cream/data/UI/gear_<Kit>_Cream.paa   inventory icons for the cream sticks
 
 import re
 import shutil
@@ -92,7 +93,7 @@ def copy_assets(fish: Path, faces: dict, heads: list[str]) -> None:
                     ADDON / "data" / "UI" / "icon_cream_ca.paa")
     for kit in KITS:
         shutil.copyfile(fish / "addons" / kit / "ui" / f"item_{kit}.paa",
-                        REPO / "addons" / "items" / "data" / "UI" / f"gear_{kit.capitalize()}_Cream.paa")
+                        ADDON / "data" / "UI" / f"gear_{kit.capitalize()}_Cream.paa")
 
 
 def face_class(head: str, kit: str, variant: str) -> str:
@@ -136,7 +137,7 @@ def write_registry(heads: list[str]) -> None:
     for kit in KITS:
         out += [f"    class {kit}_cream {{",
                 f"        displayName = CSTRING({kit});",
-                f"        items[] = {{QEGVAR(items,{kit.capitalize()}_CreamStick)}};"]
+                f"        items[] = {{QGVAR({kit.capitalize()}_CreamStick)}};"]
         if kit == "snow":
             out.append("        whiteBox = 1;")
         out.append("    };")
@@ -147,7 +148,7 @@ def write_registry(heads: list[str]) -> None:
                     f"        displayName = CSTRING({kit}_{variant});",
                     f"        shortName = CSTRING({variant});",
                     "        icon = QPATHTOF(data\\UI\\icon_cream_ca.paa);",
-                    f"        items[] = {{QEGVAR(items,{kit.capitalize()}_CreamStick)}};",
+                    f"        items[] = {{QGVAR({kit.capitalize()}_CreamStick)}};",
                     f"        categories[] = {{\"{kit}_cream\"}};",
                     "        class Faces {"]
             out += [f"            {head} = QGVAR({face_class(head, kit, variant)});" for head in heads]

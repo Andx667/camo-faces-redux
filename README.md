@@ -56,4 +56,4 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 
 ## License
 
-Camo Faces Redux is licensed under [APL-ND](./LICENSE).
+Camo Faces Redux is licensed under [APL-ND](./LICENSE), except `addons/cream`, which contains work adapted from Fisher's Fish Camo Cream and is licensed under [APL-SA](./addons/cream/LICENSE).

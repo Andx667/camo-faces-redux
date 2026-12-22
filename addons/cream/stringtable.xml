@@ -43,6 +43,48 @@
             <Bulgarian>Камуфлажен крем (Пустиня)</Bulgarian>
             <Latin>Unguentum dissimulationis (Desertum)</Latin>
         </Key>
+        <Key ID="STR_CFR_Cream_desert_creamstick_descriptionshort">
+            <English>Camo Cream (Desert). 12 uses</English>
+            <Czech>Maskovací krém (Poušť). 12 použití</Czech>
+            <French>Crème de camouflage (Désert). 12 utilisations</French>
+            <Spanish>Crema de camuflaje (Desierto). 12 usos</Spanish>
+            <Italian>Crema mimetica (Deserto). 12 usi</Italian>
+            <Polish>Krem maskujący (Pustynia). 12 użyć</Polish>
+            <Portuguese>Creme de camuflagem (Deserto). 12 utilizações</Portuguese>
+            <Russian>Камуфляжный крем (Пустыня). 12 применений</Russian>
+            <German>Tarncreme (Wüste). 12 Anwendungen</German>
+            <Korean>위장 크림 (사막). 12회 사용 가능</Korean>
+            <Japanese>カモフラージュクリーム (砂漠)。使用回数12回</Japanese>
+            <Chinese>偽裝膏 (沙漠)。可使用 12 次</Chinese>
+            <Chinesesimp>伪装膏 (沙漠)。可使用 12 次</Chinesesimp>
+            <Turkish>Kamuflaj kremi (Çöl). 12 kullanım</Turkish>
+            <Slovak>Maskovací krém (Púšť). 12 použití</Slovak>
+            <Hungarian>Álcázókrém (Sivatag). 12 használat</Hungarian>
+            <Ukrainian>Камуфляжний крем (Пустеля). 12 використань</Ukrainian>
+            <Bulgarian>Камуфлажен крем (Пустиня). 12 употреби</Bulgarian>
+            <Latin>Unguentum dissimulationis (Desertum). 12 usus</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_desert_creamstick_displayname">
+            <English>Camo Cream Stick (Desert)</English>
+            <Czech>Tyčinka maskovacího krému (Poušť)</Czech>
+            <French>Bâton de crème de camouflage (Désert)</French>
+            <Spanish>Barra de crema de camuflaje (Desierto)</Spanish>
+            <Italian>Stick di crema mimetica (Deserto)</Italian>
+            <Polish>Sztyft z kremem maskującym (Pustynia)</Polish>
+            <Portuguese>Bastão de creme de camuflagem (Deserto)</Portuguese>
+            <Russian>Карандаш камуфляжного крема (Пустыня)</Russian>
+            <German>Tarncremestift (Wüste)</German>
+            <Korean>위장 크림 스틱 (사막)</Korean>
+            <Japanese>カモフラージュクリームスティック (砂漠)</Japanese>
+            <Chinese>偽裝膏棒 (沙漠)</Chinese>
+            <Chinesesimp>伪装膏棒 (沙漠)</Chinesesimp>
+            <Turkish>Kamuflaj kremi çubuğu (Çöl)</Turkish>
+            <Slovak>Tyčinka maskovacieho krému (Púšť)</Slovak>
+            <Hungarian>Álcázókrém-stift (Sivatag)</Hungarian>
+            <Ukrainian>Олівець камуфляжного крему (Пустеля)</Ukrainian>
+            <Bulgarian>Стик с камуфлажен крем (Пустиня)</Bulgarian>
+            <Latin>Bacillum unguenti dissimulationis (Desertum)</Latin>
+        </Key>
         <Key ID="STR_CFR_Cream_desert_dark">
             <English>Camo Cream (Desert, Dark)</English>
             <Czech>Maskovací krém (Poušť, Tmavý)</Czech>
@@ -147,6 +189,48 @@
             <Ukrainian>Камуфляжний крем (Європа)</Ukrainian>
             <Bulgarian>Камуфлажен крем (Европа)</Bulgarian>
             <Latin>Unguentum dissimulationis (Europa)</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_europe_creamstick_descriptionshort">
+            <English>Camo Cream (Europe). 12 uses</English>
+            <Czech>Maskovací krém (Evropa). 12 použití</Czech>
+            <French>Crème de camouflage (Europe). 12 utilisations</French>
+            <Spanish>Crema de camuflaje (Europa). 12 usos</Spanish>
+            <Italian>Crema mimetica (Europa). 12 usi</Italian>
+            <Polish>Krem maskujący (Europa). 12 użyć</Polish>
+            <Portuguese>Creme de camuflagem (Europa). 12 utilizações</Portuguese>
+            <Russian>Камуфляжный крем (Европа). 12 применений</Russian>
+            <German>Tarncreme (Europa). 12 Anwendungen</German>
+            <Korean>위장 크림 (유럽). 12회 사용 가능</Korean>
+            <Japanese>カモフラージュクリーム (ヨーロッパ)。使用回数12回</Japanese>
+            <Chinese>偽裝膏 (歐洲)。可使用 12 次</Chinese>
+            <Chinesesimp>伪装膏 (欧洲)。可使用 12 次</Chinesesimp>
+            <Turkish>Kamuflaj kremi (Avrupa). 12 kullanım</Turkish>
+            <Slovak>Maskovací krém (Európa). 12 použití</Slovak>
+            <Hungarian>Álcázókrém (Európa). 12 használat</Hungarian>
+            <Ukrainian>Камуфляжний крем (Європа). 12 використань</Ukrainian>
+            <Bulgarian>Камуфлажен крем (Европа). 12 употреби</Bulgarian>
+            <Latin>Unguentum dissimulationis (Europa). 12 usus</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_europe_creamstick_displayname">
+            <English>Camo Cream Stick (Europe)</English>
+            <Czech>Tyčinka maskovacího krému (Evropa)</Czech>
+            <French>Bâton de crème de camouflage (Europe)</French>
+            <Spanish>Barra de crema de camuflaje (Europa)</Spanish>
+            <Italian>Stick di crema mimetica (Europa)</Italian>
+            <Polish>Sztyft z kremem maskującym (Europa)</Polish>
+            <Portuguese>Bastão de creme de camuflagem (Europa)</Portuguese>
+            <Russian>Карандаш камуфляжного крема (Европа)</Russian>
+            <German>Tarncremestift (Europa)</German>
+            <Korean>위장 크림 스틱 (유럽)</Korean>
+            <Japanese>カモフラージュクリームスティック (ヨーロッパ)</Japanese>
+            <Chinese>偽裝膏棒 (歐洲)</Chinese>
+            <Chinesesimp>伪装膏棒 (欧洲)</Chinesesimp>
+            <Turkish>Kamuflaj kremi çubuğu (Avrupa)</Turkish>
+            <Slovak>Tyčinka maskovacieho krému (Európa)</Slovak>
+            <Hungarian>Álcázókrém-stift (Európa)</Hungarian>
+            <Ukrainian>Олівець камуфляжного крему (Європа)</Ukrainian>
+            <Bulgarian>Стик с камуфлажен крем (Европа)</Bulgarian>
+            <Latin>Bacillum unguenti dissimulationis (Europa)</Latin>
         </Key>
         <Key ID="STR_CFR_Cream_europe_dark">
             <English>Camo Cream (Europe, Dark)</English>
@@ -316,6 +400,48 @@
             <Bulgarian>Камуфлажен крем (Сняг)</Bulgarian>
             <Latin>Unguentum dissimulationis (Nix)</Latin>
         </Key>
+        <Key ID="STR_CFR_Cream_snow_creamstick_descriptionshort">
+            <English>Camo Cream (Snow). 12 uses</English>
+            <Czech>Maskovací krém (Sníh). 12 použití</Czech>
+            <French>Crème de camouflage (Neige). 12 utilisations</French>
+            <Spanish>Crema de camuflaje (Nieve). 12 usos</Spanish>
+            <Italian>Crema mimetica (Neve). 12 usi</Italian>
+            <Polish>Krem maskujący (Śnieg). 12 użyć</Polish>
+            <Portuguese>Creme de camuflagem (Neve). 12 utilizações</Portuguese>
+            <Russian>Камуфляжный крем (Снег). 12 применений</Russian>
+            <German>Tarncreme (Schnee). 12 Anwendungen</German>
+            <Korean>위장 크림 (설원). 12회 사용 가능</Korean>
+            <Japanese>カモフラージュクリーム (雪原)。使用回数12回</Japanese>
+            <Chinese>偽裝膏 (雪地)。可使用 12 次</Chinese>
+            <Chinesesimp>伪装膏 (雪地)。可使用 12 次</Chinesesimp>
+            <Turkish>Kamuflaj kremi (Kar). 12 kullanım</Turkish>
+            <Slovak>Maskovací krém (Sneh). 12 použití</Slovak>
+            <Hungarian>Álcázókrém (Hó). 12 használat</Hungarian>
+            <Ukrainian>Камуфляжний крем (Сніг). 12 використань</Ukrainian>
+            <Bulgarian>Камуфлажен крем (Сняг). 12 употреби</Bulgarian>
+            <Latin>Unguentum dissimulationis (Nix). 12 usus</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_snow_creamstick_displayname">
+            <English>Camo Cream Stick (Snow)</English>
+            <Czech>Tyčinka maskovacího krému (Sníh)</Czech>
+            <French>Bâton de crème de camouflage (Neige)</French>
+            <Spanish>Barra de crema de camuflaje (Nieve)</Spanish>
+            <Italian>Stick di crema mimetica (Neve)</Italian>
+            <Polish>Sztyft z kremem maskującym (Śnieg)</Polish>
+            <Portuguese>Bastão de creme de camuflagem (Neve)</Portuguese>
+            <Russian>Карандаш камуфляжного крема (Снег)</Russian>
+            <German>Tarncremestift (Schnee)</German>
+            <Korean>위장 크림 스틱 (설원)</Korean>
+            <Japanese>カモフラージュクリームスティック (雪原)</Japanese>
+            <Chinese>偽裝膏棒 (雪地)</Chinese>
+            <Chinesesimp>伪装膏棒 (雪地)</Chinesesimp>
+            <Turkish>Kamuflaj kremi çubuğu (Kar)</Turkish>
+            <Slovak>Tyčinka maskovacieho krému (Sneh)</Slovak>
+            <Hungarian>Álcázókrém-stift (Hó)</Hungarian>
+            <Ukrainian>Олівець камуфляжного крему (Сніг)</Ukrainian>
+            <Bulgarian>Стик с камуфлажен крем (Сняг)</Bulgarian>
+            <Latin>Bacillum unguenti dissimulationis (Nix)</Latin>
+        </Key>
         <Key ID="STR_CFR_Cream_snow_dark">
             <English>Camo Cream (Snow, Dark)</English>
             <Czech>Maskovací krém (Sníh, Tmavý)</Czech>
@@ -420,6 +546,48 @@
             <Ukrainian>Камуфляжний крем (Тропіки)</Ukrainian>
             <Bulgarian>Камуфлажен крем (Тропици)</Bulgarian>
             <Latin>Unguentum dissimulationis (Tropici)</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_tropical_creamstick_descriptionshort">
+            <English>Camo Cream (Tropical). 12 uses</English>
+            <Czech>Maskovací krém (Tropy). 12 použití</Czech>
+            <French>Crème de camouflage (Tropiques). 12 utilisations</French>
+            <Spanish>Crema de camuflaje (Trópico). 12 usos</Spanish>
+            <Italian>Crema mimetica (Tropicale). 12 usi</Italian>
+            <Polish>Krem maskujący (Tropiki). 12 użyć</Polish>
+            <Portuguese>Creme de camuflagem (Tropical). 12 utilizações</Portuguese>
+            <Russian>Камуфляжный крем (Тропики). 12 применений</Russian>
+            <German>Tarncreme (Tropen). 12 Anwendungen</German>
+            <Korean>위장 크림 (열대). 12회 사용 가능</Korean>
+            <Japanese>カモフラージュクリーム (熱帯)。使用回数12回</Japanese>
+            <Chinese>偽裝膏 (熱帶)。可使用 12 次</Chinese>
+            <Chinesesimp>伪装膏 (热带)。可使用 12 次</Chinesesimp>
+            <Turkish>Kamuflaj kremi (Tropikal). 12 kullanım</Turkish>
+            <Slovak>Maskovací krém (Trópy). 12 použití</Slovak>
+            <Hungarian>Álcázókrém (Trópusok). 12 használat</Hungarian>
+            <Ukrainian>Камуфляжний крем (Тропіки). 12 використань</Ukrainian>
+            <Bulgarian>Камуфлажен крем (Тропици). 12 употреби</Bulgarian>
+            <Latin>Unguentum dissimulationis (Tropici). 12 usus</Latin>
+        </Key>
+        <Key ID="STR_CFR_Cream_tropical_creamstick_displayname">
+            <English>Camo Cream Stick (Tropical)</English>
+            <Czech>Tyčinka maskovacího krému (Tropy)</Czech>
+            <French>Bâton de crème de camouflage (Tropiques)</French>
+            <Spanish>Barra de crema de camuflaje (Trópico)</Spanish>
+            <Italian>Stick di crema mimetica (Tropicale)</Italian>
+            <Polish>Sztyft z kremem maskującym (Tropiki)</Polish>
+            <Portuguese>Bastão de creme de camuflagem (Tropical)</Portuguese>
+            <Russian>Карандаш камуфляжного крема (Тропики)</Russian>
+            <German>Tarncremestift (Tropen)</German>
+            <Korean>위장 크림 스틱 (열대)</Korean>
+            <Japanese>カモフラージュクリームスティック (熱帯)</Japanese>
+            <Chinese>偽裝膏棒 (熱帶)</Chinese>
+            <Chinesesimp>伪装膏棒 (热带)</Chinesesimp>
+            <Turkish>Kamuflaj kremi çubuğu (Tropikal)</Turkish>
+            <Slovak>Tyčinka maskovacieho krému (Trópy)</Slovak>
+            <Hungarian>Álcázókrém-stift (Trópusok)</Hungarian>
+            <Ukrainian>Олівець камуфляжного крему (Тропіки)</Ukrainian>
+            <Bulgarian>Стик с камуфлажен крем (Тропици)</Bulgarian>
+            <Latin>Bacillum unguenti dissimulationis (Tropici)</Latin>
         </Key>
         <Key ID="STR_CFR_Cream_tropical_dark">
             <English>Camo Cream (Tropical, Dark)</English>

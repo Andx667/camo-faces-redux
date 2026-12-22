@@ -56,7 +56,7 @@ Camo Faces Redux is fully open-source. Bug reports, feature requests, and contri
 [Documentation](https://andx667.github.io/camo-faces-redux/)  
 [Discord](https://discord.gg/ag4v6kxYAa)
 
-Licensed under [APL-ND](https://github.com/Andx667/camo-faces-redux/blob/main/LICENSE).
+Licensed under [APL-ND](https://github.com/Andx667/camo-faces-redux/blob/main/LICENSE), except the camo creams (`addons/cream`, adapted from Fisher's Fish Camo Cream), which are licensed under [APL-SA](https://github.com/Andx667/camo-faces-redux/blob/main/addons/cream/LICENSE).
 
 ---
 

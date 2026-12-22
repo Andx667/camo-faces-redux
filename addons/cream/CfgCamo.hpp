@@ -6,20 +6,20 @@
 class CfgCamoCategories {
     class desert_cream {
         displayName = CSTRING(desert);
-        items[] = {QEGVAR(items,Desert_CreamStick)};
+        items[] = {QGVAR(Desert_CreamStick)};
     };
     class europe_cream {
         displayName = CSTRING(europe);
-        items[] = {QEGVAR(items,Europe_CreamStick)};
+        items[] = {QGVAR(Europe_CreamStick)};
     };
     class snow_cream {
         displayName = CSTRING(snow);
-        items[] = {QEGVAR(items,Snow_CreamStick)};
+        items[] = {QGVAR(Snow_CreamStick)};
         whiteBox = 1;
     };
     class tropical_cream {
         displayName = CSTRING(tropical);
-        items[] = {QEGVAR(items,Tropical_CreamStick)};
+        items[] = {QGVAR(Tropical_CreamStick)};
     };
 };
 
@@ -28,7 +28,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(desert_regular);
         shortName = CSTRING(regular);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Desert_CreamStick)};
+        items[] = {QGVAR(Desert_CreamStick)};
         categories[] = {"desert_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Desert_Regular);
@@ -121,7 +121,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(desert_dark);
         shortName = CSTRING(dark);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Desert_CreamStick)};
+        items[] = {QGVAR(Desert_CreamStick)};
         categories[] = {"desert_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Desert_Dark);
@@ -214,7 +214,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(desert_half);
         shortName = CSTRING(half);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Desert_CreamStick)};
+        items[] = {QGVAR(Desert_CreamStick)};
         categories[] = {"desert_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Desert_Half);
@@ -307,7 +307,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(desert_light);
         shortName = CSTRING(light);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Desert_CreamStick)};
+        items[] = {QGVAR(Desert_CreamStick)};
         categories[] = {"desert_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Desert_Light);
@@ -400,7 +400,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(europe_regular);
         shortName = CSTRING(regular);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Europe_CreamStick)};
+        items[] = {QGVAR(Europe_CreamStick)};
         categories[] = {"europe_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Europe_Regular);
@@ -493,7 +493,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(europe_dark);
         shortName = CSTRING(dark);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Europe_CreamStick)};
+        items[] = {QGVAR(Europe_CreamStick)};
         categories[] = {"europe_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Europe_Dark);
@@ -586,7 +586,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(europe_half);
         shortName = CSTRING(half);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Europe_CreamStick)};
+        items[] = {QGVAR(Europe_CreamStick)};
         categories[] = {"europe_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Europe_Half);
@@ -679,7 +679,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(europe_light);
         shortName = CSTRING(light);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Europe_CreamStick)};
+        items[] = {QGVAR(Europe_CreamStick)};
         categories[] = {"europe_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Europe_Light);
@@ -772,7 +772,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(snow_regular);
         shortName = CSTRING(regular);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Snow_CreamStick)};
+        items[] = {QGVAR(Snow_CreamStick)};
         categories[] = {"snow_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Snow_Regular);
@@ -865,7 +865,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(snow_dark);
         shortName = CSTRING(dark);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Snow_CreamStick)};
+        items[] = {QGVAR(Snow_CreamStick)};
         categories[] = {"snow_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Snow_Dark);
@@ -958,7 +958,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(snow_half);
         shortName = CSTRING(half);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Snow_CreamStick)};
+        items[] = {QGVAR(Snow_CreamStick)};
         categories[] = {"snow_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Snow_Half);
@@ -1051,7 +1051,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(snow_light);
         shortName = CSTRING(light);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Snow_CreamStick)};
+        items[] = {QGVAR(Snow_CreamStick)};
         categories[] = {"snow_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Snow_Light);
@@ -1144,7 +1144,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(tropical_regular);
         shortName = CSTRING(regular);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Tropical_CreamStick)};
+        items[] = {QGVAR(Tropical_CreamStick)};
         categories[] = {"tropical_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Tropical_Regular);
@@ -1237,7 +1237,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(tropical_dark);
         shortName = CSTRING(dark);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Tropical_CreamStick)};
+        items[] = {QGVAR(Tropical_CreamStick)};
         categories[] = {"tropical_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Tropical_Dark);
@@ -1330,7 +1330,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(tropical_half);
         shortName = CSTRING(half);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Tropical_CreamStick)};
+        items[] = {QGVAR(Tropical_CreamStick)};
         categories[] = {"tropical_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Tropical_Half);
@@ -1423,7 +1423,7 @@ class CfgCamoSchemes {
         displayName = CSTRING(tropical_light);
         shortName = CSTRING(light);
         icon = QPATHTOF(data\UI\icon_cream_ca.paa);
-        items[] = {QEGVAR(items,Tropical_CreamStick)};
+        items[] = {QGVAR(Tropical_CreamStick)};
         categories[] = {"tropical_cream"};
         class Faces {
             AfricanHead_01 = QGVAR(AfricanHead_01_Tropical_Light);
