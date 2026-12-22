@@ -82,6 +82,7 @@ nav:
       - Common: components/common.md
       - Dialog: components/dialog.md
       - Faces: components/faces.md
+      - Camo Cream: components/cream.md
       - Items: components/items.md
       - Zeus Enhanced Compat: components/compat_zen.md
   - Contributing: contributing.md

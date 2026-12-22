@@ -21,7 +21,7 @@
 
 __Requires__ [CBA_A3](https://github.com/CBATeam/CBA_A3) and [ACE3](https://github.com/acemod/ACE3).
 
-__Camo Faces Redux__ (CFR) gives players the possibility to camouflage their faces during Arma 3 Missions. It builds on the previous work by Sk3y and Feldhobel in the mod [Camofaces](https://steamcommunity.com/sharedfiles/filedetails/?id=346665985&searchtext=camo+faces).
+__Camo Faces Redux__ (CFR) gives players the possibility to camouflage their faces during Arma 3 Missions. It builds on the previous work by Sk3y and Feldhobel in the mod [Camofaces](https://steamcommunity.com/sharedfiles/filedetails/?id=346665985&searchtext=camo+faces), and includes Fisher's camo creams from [Fish Camo Cream](https://steamcommunity.com/workshop/filedetails/?id=2928596081).
 
 The project is entirely __open-source__ and any contributions are welcome.
 
@@ -40,7 +40,8 @@ Docs: <https://andx667.github.io/camo-faces-redux/>
   - US Flash
   - US Stains
   - Bohemia's own Marksmen DLC camo faces, if you own it
-- Adds consumable facepaint sticks (12 uses each) needed to camouflage your face, and a supply box stocked with them
+  - Fisher's camo creams from [Fish Camo Cream](https://steamcommunity.com/workshop/filedetails/?id=2928596081): Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light
+- Adds consumable facepaint and camo cream sticks (12 uses each) needed to camouflage your face, and a supply box stocked with them
 - Camouflage yourself through a dialog or through ACE self-actions, or paint (and clean) the face of a friendly teammate or AI unit through the ACE interaction menu on their head
 - Short painting animations for every layer, visible to other players (can be turned off)
 - Optional wear-off: camo can fade after a configurable time, with a warning shortly before it goes

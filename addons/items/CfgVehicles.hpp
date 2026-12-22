@@ -13,6 +13,10 @@ class CfgVehicles {
             MACRO_ADDMAGAZINE(GVAR(BW_FacepaintStick),10);
             MACRO_ADDMAGAZINE(GVAR(Serbian_FacepaintStick),10);
             // MACRO_ADDMAGAZINE(GVAR(SnowStripes_FacepaintStick),10); // back in once SnowStripes is finished
+            MACRO_ADDMAGAZINE(GVAR(Desert_CreamStick),10);
+            MACRO_ADDMAGAZINE(GVAR(Europe_CreamStick),10);
+            MACRO_ADDMAGAZINE(GVAR(Snow_CreamStick),10);
+            MACRO_ADDMAGAZINE(GVAR(Tropical_CreamStick),10);
         };
         class TransportItems {};
     };

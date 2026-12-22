@@ -19,8 +19,9 @@ Adds camo face variants for the base game's faces, and for those added by Apex, 
 - US Flash
 - US Stains
 - Bohemia's own Marksmen DLC camo faces, if you own it
+- Fisher's camo creams from [Fish Camo Cream](https://steamcommunity.com/workshop/filedetails/?id=2928596081): Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light
 
-Includes consumable facepaint sticks (12 uses each) needed to apply each camo scheme, and a supply box stocked with all four.
+Includes consumable facepaint and camo cream sticks (12 uses each) needed to apply each camo scheme, and a supply box stocked with them.
 
 Camo can optionally wear off after a configurable time, with a warning shortly before it goes.
 
@@ -44,6 +45,7 @@ Every layer of camo plays a short painting animation that other players see. The
 
 - Original mod: Sk3y, Feldhobel
 - Rewrite: Andx
+- Camo creams: Fisher (from [Fish Camo Cream](https://steamcommunity.com/workshop/filedetails/?id=2928596081))
 
 ## Source & Issues
 

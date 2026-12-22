@@ -17,7 +17,8 @@ Adds the inventory items needed to camouflage your face, and a supply box to dis
 | Serbian Facepaint Stick | `cfr_items_Serbian_FacepaintStick` | Used by the Serbian Armed Forces. 12 uses |
 | US Facepaint Stick | `cfr_items_US_FacepaintStick` | Used by the US Armed Forces. 12 uses |
 | Snow Stripes Facepaint Stick | `cfr_items_SnowStripes_FacepaintStick` | White/green paint that unlocks the Snow Stripes scheme; reuses the BW model and icon as a placeholder. 12 uses. Hidden (`scope = 1`, not in the supply box) until the scheme is finished |
-| Box of Facepaint | `cfr_items_box` | A `Box_NATO_Support_F`-based supply crate stocked with 10 of each facepaint stick above |
+| Camo Cream Stick (Desert / Europe / Snow / Tropical) | `cfr_items_<Kit>_CreamStick` | Unlocks that kit's `cfr_cream` schemes. Fisher's icons (from Fish Camo Cream, copied by `tools/import_fish_cream.py`) on the US stick's model as a placeholder - Fish's own kit models carry ~18 MB of textures each. 12 uses |
+| Box of Facepaint | `cfr_items_box` | A `Box_NATO_Support_F`-based supply crate stocked with 10 of each facepaint and cream stick above |
 | BW / Serbian / US / Snow Stripes Facepaint | `cfr_items_BW_Facepaint`, `cfr_items_Serbian_Facepaint`, `cfr_items_US_Facepaint`, `cfr_items_SnowStripes_Facepaint` | **Legacy** plain items, kept so existing missions and loadouts still work. They never run out and still unlock the same schemes, but are hidden from the arsenal and editor (`scope = 1`) |
 
 ## Consumable sticks
@@ -34,4 +35,4 @@ Which item unlocks which scheme is not decided here: each scheme lists its unloc
 
 ## Credits
 
-All models and textures were made by Sk3y and Feldhobel.
+All models and textures were made by Sk3y and Feldhobel, except the cream stick icons, which were made by Fisher for Fish Camo Cream (APL-SA).
