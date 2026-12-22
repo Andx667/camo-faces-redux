@@ -32,13 +32,14 @@ Everything except `config.cpp`, `script_component.hpp`, `CfgMagazines.hpp`, `Cfg
 | `data/<kit>/<variant>/` | Fish's rvmats for each covered head, with paths rewritten to this addon, and the textures they use |
 | `CfgFaces.hpp` | 1344 face classes (84 heads × 16) |
 | `CfgCamo.hpp` | The 4 categories and 16 schemes, with their face pairs |
+| `data/sticks/` | Fish's kit models for the sticks (`<Kit>_Cream.p3d`, `.rvmat` and textures). Each MLOD model is parsed and written back with its face paths pointing here (unexpected content stops the import; the parser round-trips every existing model byte for byte), and the textures are scaled from 4096 to 1024: about 2 MB per kit instead of 18 |
 | `data/UI/` | Fish's cream action icon (`icon_cream_ca.paa`, used by every cream scheme) and his kit icons for the sticks (`gear_<Kit>_Cream.paa`) |
 
 To pick up a new Fish release, re-run it and review the diff.
 
 ## Cream sticks
 
-`CfgMagazines.hpp` defines `cfr_cream_<Kit>_CreamStick`, one per kit. Each inherits from `cfr_items_US_FacepaintStick`, so it is a 12-use consumable like the facepaint sticks (see `cfr_items`' README), with Fisher's icon and, for now, the US stick's model. `CfgVehicles.hpp` merges them into `cfr_items_box`'s `TransportMagazines`, 10 of each.
+`CfgMagazines.hpp` defines `cfr_cream_<Kit>_CreamStick`, one per kit. Each inherits from `cfr_items_US_FacepaintStick`, so it is a 12-use consumable like the facepaint sticks (see `cfr_items`' README), with Fisher's icon and kit model. `CfgVehicles.hpp` merges them into `cfr_items_box`'s `TransportMagazines`, 10 of each.
 
 ## Fixes to Fish's materials
 
@@ -54,4 +55,4 @@ Fish covers 99 heads. The import keeps the 84 that CFR registers in `CfgCamoBase
 
 ## Credits
 
-The camo cream textures, materials and icons were made by Fisher for Fish Camo Cream, released under APL-SA. This addon reuses them under the same license.
+The camo cream textures, materials, icons and kit models were made by Fisher for Fish Camo Cream, released under APL-SA. This addon reuses them under the same license.

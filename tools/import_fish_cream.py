@@ -16,16 +16,26 @@
 #   addons/cream/CfgCamo.hpp             categories and schemes for cfr_common's registry
 #   addons/cream/data/UI/icon_cream_ca.paa      ACE action icon for the cream schemes
 #   addons/cream/data/UI/gear_<Kit>_Cream.paa   inventory icons for the cream sticks
+#   addons/cream/data/sticks/            Fish's kit models for the cream sticks, with their
+#                                        textures scaled down to MODEL_TEXTURE_SIZE
+#
+# Needs Pillow and HEMTT (for PAA conversion) on PATH.
 
 import re
 import shutil
+import struct
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 ADDON = REPO / "addons" / "cream"
 KITS = ["desert", "europe", "snow", "tropical"]
 VARIANTS = ["regular", "dark", "half", "light"]
+STICKS = ADDON / "data" / "sticks"
+# Fish's kit textures are 4096x4096 (~18 MB per kit); a small tube doesn't need that
+MODEL_TEXTURE_SIZE = 1024
 
 # a full class, or a one-line "{};" alias (Fish's Default_* faces, which CFR doesn't need)
 FACE_RE = re.compile(r"class (\w+)_fish_(\w+?)_(\w+?)_cream\s*:\s*(\w+)\s*\{(\};|.*?\n\};)", re.S)
@@ -165,6 +175,96 @@ def write_registry(heads: list[str]) -> None:
     out += ["};", ""]
     (ADDON / "CfgCamo.hpp").write_text("\n".join(out), encoding="utf-8", newline="\n")
 
+def _cstr(data: bytes, pos: int) -> tuple[bytes, int]:
+    end = data.index(b"\0", pos)
+    return data[pos:end], end + 1
+
+
+def rewrite_mlod(data: bytes, rename) -> bytes:
+    """Re-serialise an MLOD p3d with each face's texture and material passed through rename().
+
+    The whole file is parsed, so anything unexpected stops the import instead of producing a
+    model that looks fine and breaks at binarisation. Face strings are variable-length and
+    nothing in the format points at them by offset, so they can change length safely.
+    """
+    magic, version, nlods = struct.unpack_from("<4sII", data, 0)
+    if magic != b"MLOD":
+        sys.exit("not an MLOD p3d")
+    out, pos = bytearray(data[:12]), 12
+    for _ in range(nlods):
+        sig, v1, v2, npoints, nnormals, nfaces, flags = struct.unpack_from("<4s6I", data, pos)
+        if sig != b"P3DM" or v1 != 0x1C:
+            sys.exit(f"unsupported LOD header {sig} {v1:#x}")
+        head = 28 + npoints * 16 + nnormals * 12
+        out += data[pos:pos + head]
+        pos += head
+        for _ in range(nfaces):
+            out += data[pos:pos + 72]  # vertex count, 4 vertices, flags
+            pos += 72
+            for _ in range(2):  # texture, material
+                text, pos = _cstr(data, pos)
+                out += rename(text) + b"\0"
+        if data[pos:pos + 4] != b"TAGG":
+            sys.exit("expected TAGG after the faces")
+        start, pos = pos, pos + 4
+        while True:
+            name, pos = _cstr(data, pos + 1)  # active flag, then name
+            (size,) = struct.unpack_from("<I", data, pos)
+            pos += 4 + size
+            if name == b"#EndOfFile#":
+                break
+        pos += 4  # LOD resolution
+        out += data[start:pos]
+    if pos != len(data):
+        sys.exit(f"{len(data) - pos} unexpected trailing bytes")
+    return bytes(out)
+
+
+def scale_texture(src: Path, dst: Path, tmp: Path) -> None:
+    from PIL import Image
+    png = tmp / (dst.stem + ".png")
+    subprocess.run(["hemtt", "utils", "paa", "convert", str(src), str(png)], check=True, capture_output=True)
+    Image.open(png).resize((MODEL_TEXTURE_SIZE, MODEL_TEXTURE_SIZE), Image.LANCZOS).save(png)
+    dst.unlink(missing_ok=True)
+    subprocess.run(["hemtt", "utils", "paa", "convert", str(png), str(dst)], check=True, capture_output=True)
+
+
+def import_kit_models(fish: Path) -> None:
+    """Fish's kit models for the cream sticks, retargeted at this addon's copies."""
+    STICKS.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        for kit in KITS:
+            name = f"{kit.capitalize()}_Cream"
+            src = fish / "addons" / kit / "data"
+            fish_dir = f"z\\fish_camo_cream\\addons\\{kit}\\data\\cam_{kit}"
+            paths = {
+                f"{fish_dir}.rvmat": f"z\\cfr\\addons\\cream\\data\\sticks\\{name}.rvmat",
+                **{f"{fish_dir}_{t}.paa": f"z\\cfr\\addons\\cream\\data\\sticks\\{name}_{t}.paa"
+                   for t in ("co", "nohq", "smdi")},
+            }
+            lower = {k.lower(): v for k, v in paths.items()}
+
+            def rename(text: bytes) -> bytes:
+                if not text:
+                    return text
+                new = lower.get(text.decode("ascii").lower())
+                if new is None:
+                    sys.exit(f"cam_{kit}.p3d: unexpected face path {text!r}")
+                return new.encode("ascii")
+
+            model = rewrite_mlod((src / f"cam_{kit}.p3d").read_bytes(), rename)
+            (STICKS / f"{name}.p3d").write_bytes(model)
+
+            rvmat = (src / f"cam_{kit}.rvmat").read_text(encoding="utf-8").replace("\t", "    ")
+            for old, new in paths.items():
+                rvmat = re.sub(re.escape(old), lambda _: new, rvmat, flags=re.I)
+            if "fish_camo_cream" in rvmat.lower():
+                sys.exit(f"cam_{kit}.rvmat: a Fish path is left after rewriting")
+            (STICKS / f"{name}.rvmat").write_text(rvmat, encoding="utf-8", newline="\n")
+
+            for t in ("co", "nohq", "smdi"):
+                scale_texture(src / f"cam_{kit}_{t}.paa", STICKS / f"{name}_{t}.paa", Path(tmp))
+
 
 def main() -> None:
     if len(sys.argv) != 2:
@@ -180,6 +280,7 @@ def main() -> None:
     copy_assets(fish, faces, heads)
     write_faces(faces, heads)
     write_registry(heads)
+    import_kit_models(fish)
     skipped = sorted(fish_heads - set(heads))
     print(f"{len(heads)} heads x {len(KITS)} kits x {len(VARIANTS)} variants imported")
     print(f"Fish heads CFR doesn't register, skipped: {', '.join(skipped)}")
