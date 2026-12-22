@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Cream - Add Fisher's camo creams from Fish Camo Cream (Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light) with their own camo cream sticks, no extra mod needed (#78) by Andx
+- Cream - Add Fisher's camo creams from Fish Camo Cream (Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light) with their own camo cream sticks, no extra mod needed (#80) by Andx
 
 ### Changed
 
