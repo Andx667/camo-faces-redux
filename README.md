@@ -12,7 +12,7 @@
         <img src="https://img.shields.io/steam/downloads/3799682446.svg?style=flat-square&label=Downloads" alt="Camo Faces Redux Downloads">
     </a>
     <a href="https://github.com/Andx667/camo-faces-redux/blob/main/LICENSE">
-        <img src="https://img.shields.io/badge/License-APL ND-red?style=flat-square" alt="Camo Faces Redux License">
+        <img src="https://img.shields.io/badge/License-APL SA-red?style=flat-square" alt="Camo Faces Redux License">
     </a>
     <br>
     <img src="https://img.shields.io/github/actions/workflow/status/Andx667/camo-faces-redux/check.yml?style=flat-square&label=Check" alt="Check">
@@ -55,4 +55,4 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 
 ## License
 
-Camo Faces Redux is licensed under [APL-ND](./LICENSE).
+Camo Faces Redux is licensed under [APL-SA](./LICENSE).
