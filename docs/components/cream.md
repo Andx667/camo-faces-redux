@@ -12,7 +12,7 @@ There are four creams, each with its own stick:
 | Camo Cream (Tropical) | `cfr_cream_Tropical_CreamStick` | Regular, Dark, Half, Light |
 
 - Carry a cream stick to see its cream in the Camo Faces dialog and the ACE self-actions. Zeus can apply any of them from the ZEN menu.
-- Each stick has 12 uses, like the facepaint sticks, and the Box of Facepaint carries 10 of each.
+- Each stick has its own model and 12 uses, like the facepaint sticks, and the Box of Facepaint carries 10 of each.
 - The creams work like every other pattern: they wash off in water and wear off over time if those settings are on.
 - They cover the same faces as the rest of the mod, DLC faces included if you own the DLC.
 
