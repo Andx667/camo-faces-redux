@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-22
+
 ### Added
 
 - Cream - Add Fisher's camo creams from Fish Camo Cream (Desert, Europe, Snow and Tropical, each in Regular, Dark, Half and Light) with their own camo cream sticks and Fisher's kit models, no extra mod needed. This part of the mod is licensed APL-SA, like Fish Camo Cream (#80, #81) by Andx
@@ -16,8 +18,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Main - Change the launcher entry to show the mod's version, and the GitHub link to point to the renamed repository (#67) by Andx
 - Items - Change facepaint sticks to 12 uses instead of 10, in preparation for layered camo (#69) where every layer costs one use. Sticks already in a saved loadout keep the uses they had left (#70) by Andx
 - Dialog - Change the dialog's tooltips to show in your game language (#73) by Andx
-- The launcher entry shows the version of the mod in its name, and the GitHub link points to the renamed repository
-- Facepaint sticks now have 12 uses instead of 10, in preparation for layered camo where every layer costs one use (#69). Sticks already in a saved loadout keep the uses they had left
 
 ### Fixed
 
@@ -135,13 +135,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release (RC1)
 
-[Unreleased]: https://github.com/Andx667/Camo_Faces_Redux/compare/v2.1.1...HEAD
-[2.1.1]: https://github.com/Andx667/Camo_Faces_Redux/compare/v2.1.0...v2.1.1
-[2.1.0]: https://github.com/Andx667/Camo_Faces_Redux/compare/v2.0.0...v2.1.0
-[2.0.0]: https://github.com/Andx667/Camo_Faces_Redux/compare/v1.0.0...v2.0.0
-[1.0.0]: https://github.com/Andx667/Camo_Faces_Redux/compare/v0.9.4...v1.0.0
-[0.9.4]: https://github.com/Andx667/Camo_Faces_Redux/compare/v0.9.3...v0.9.4
-[0.9.3]: https://github.com/Andx667/Camo_Faces_Redux/compare/v0.9.2...v0.9.3
-[0.9.2]: https://github.com/Andx667/Camo_Faces_Redux/compare/v0.9.1...v0.9.2
-[0.9.1]: https://github.com/Andx667/Camo_Faces_Redux/compare/v0.9.0...v0.9.1
-[0.9.0]: https://github.com/Andx667/Camo_Faces_Redux/releases/tag/v0.9.0
+[Unreleased]: https://github.com/Andx667/camo-faces-redux/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/Andx667/camo-faces-redux/compare/v2.1.1...v2.2.0
+[2.1.1]: https://github.com/Andx667/camo-faces-redux/compare/v2.1.0...v2.1.1
+[2.1.0]: https://github.com/Andx667/camo-faces-redux/compare/v2.0.0...v2.1.0
+[2.0.0]: https://github.com/Andx667/camo-faces-redux/compare/v1.0.0...v2.0.0
+[1.0.0]: https://github.com/Andx667/camo-faces-redux/compare/v0.9.4...v1.0.0
+[0.9.4]: https://github.com/Andx667/camo-faces-redux/compare/v0.9.3...v0.9.4
+[0.9.3]: https://github.com/Andx667/camo-faces-redux/compare/v0.9.2...v0.9.3
+[0.9.2]: https://github.com/Andx667/camo-faces-redux/compare/v0.9.1...v0.9.2
+[0.9.1]: https://github.com/Andx667/camo-faces-redux/compare/v0.9.0...v0.9.1
+[0.9.0]: https://github.com/Andx667/camo-faces-redux/releases/tag/v0.9.0
