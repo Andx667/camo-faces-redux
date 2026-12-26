@@ -32,7 +32,7 @@ TRACE_2("fnc_startAnimation",_painter,_target);
 private _animation = [_painter, _target] call FUNC(getAnimation);
 if (_animation == "") exitWith {false};
 
-if (!isNull _target && {_target != _painter}) then {
+if (!isNull _target && _target != _painter) then {
     _painter setDir (_painter getDir _target);
 };
 
