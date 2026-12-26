@@ -47,7 +47,7 @@ private _kind = switch (true) do {
 };
 if (_kind == "") exitWith {""};
 
-private _who = ["other", "self"] select (isNull _target || {_target == _painter});
+private _who = ["other", "self"] select (isNull _target || _target == _painter);
 
 private _animation = GVAR(animations) getOrDefault [format ["%1_%2", _who, _kind], ""];
 

@@ -24,8 +24,8 @@ params [["_target", objNull, [objNull]]];
 private _painter = ACE_player;
 
 !isNull _target
-&& {GVAR(allowPaintingOthers)}
-&& {_target != _painter}
+&& GVAR(allowPaintingOthers)
+&& _target != _painter
 && {_painter distance _target <= BUDDY_MAX_DISTANCE}
 && {_target isKindOf "CAManBase"}
 && {alive _target}
